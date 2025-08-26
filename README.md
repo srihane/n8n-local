@@ -2,6 +2,9 @@
 
 Stack de prod légère et de dev pour **n8n** avec **mode queue (Redis)** et **Postgres** persistant.
 
+- Ollama local url
+http://host.docker.internal:11434
+
 ## 📦 Contenu
 - `n8n` (web UI)  
 - `n8n-worker` (exécutions en file)  
